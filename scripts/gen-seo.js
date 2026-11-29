@@ -5,6 +5,8 @@ const { ROOT, SITE_URL, GAMES, BOOKS, SOCIAL_HUB } = require('./site-core');
 
 // Main landing page of every game (where search engines and AI agents should be sent)
 const GAME_PAGES = {
+  attackthem: 'https://attackthem.locadeserta.com/',
+  defendus: 'https://defendus.locadeserta.com/',
   sicha: 'https://sicha.locadeserta.com/',
   settlers: 'https://settlers.locadeserta.com',
   odesa: `${SITE_URL}/odesa/`,

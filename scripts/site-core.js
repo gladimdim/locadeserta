@@ -84,6 +84,30 @@ const UI = {
 // Structured Data for All Games
 const GAMES = [
   {
+    id: 'attackthem',
+    categories: 'mobilepc',
+    badgeClass: '',
+    image: '/assets/og/og-attackthem.png',
+    en: {
+      badge: 'Tactical Drone Strike • Coming Soon',
+      title: 'Attack Them!',
+      desc: 'Plan the strike. Break the air-defense net. A 16-bit pseudo-3D night tactical drone & cruise-missile strategy game: pull back the runway catapult, curve trajectories around radars, drop decoys & FPV swarms, deploy Neptune-M and Storm-Shadow, and watch ExilNova+ morning battle reports erupt. 6 campaigns (52 operations) including Southern Refineries free and Bunker Grandpa finale. Coming soon to Google Play.',
+      platforms: ['Android (Soon)'],
+      actions: [
+        { label: '🎯 attackthem.locadeserta.com', href: 'https://attackthem.locadeserta.com/', cls: 'btn-primary' }
+      ]
+    },
+    uk: {
+      badge: 'Тактика Дронових Ударів • Незабаром',
+      title: 'Attack Them!',
+      desc: 'Сплануй наліт. Прорви ППО. 16-бітна нічна псевдо-3D стратегія дронових і ракетних ударів: викривляй маршрути зі злітної смуги в обхід радарів, розряджай ЗРК обманками, скидай рої FPV, запускай «Нептун-М» і «Шторм-Тінь» та дивись ранкові зведення ExilNova+. 6 кампаній (52 операції): «НПЗ Півдня» безкоштовно + 5 DLC включно з фіналом «Бункерний Дід». Незабаром у Google Play.',
+      platforms: ['Android (Незабаром)'],
+      actions: [
+        { label: '🎯 attackthem.locadeserta.com', href: 'https://attackthem.locadeserta.com/uk/', cls: 'btn-primary' }
+      ]
+    }
+  },
+  {
     id: 'defendus',
     categories: 'mobilepc',
     badgeClass: 'live',

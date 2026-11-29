@@ -214,6 +214,19 @@ function buildHomePage(lang) {
         </div>
         <div class="timeline">
           <div class="news-item">
+            <img class="news-thumb" src="/assets/news/attackthem.webp" alt="" width="176" height="99" loading="lazy" decoding="async">
+            <div class="news-date">${isUk ? '29 Листопада 2026' : 'Nov 29, 2026'}</div>
+            <div>
+              <strong>${isUk ? 'Готуємо нову гру — Attack Them! — незабаром у Google Play!' : 'New Game in Development — Attack Them! — Coming Soon to Google Play!'}</strong>
+              <p style="color: var(--text-secondary); margin-top: 0.25rem; font-size: 0.94rem;">
+                ${isUk
+                  ? 'Працюємо над 16-бітною псевдо-3D стратегією нічних дронових і ракетних ударів: викривлені траєкторії зі злітної смуги, обманки проти ЗРК, рої FPV, крилаті ракети «Нептун-М» і «Шторм-Тінь», 6 кампаній (52 операції — «НПЗ Півдня» безкоштовно + DLC «Кримський Міст», «Балтика», «Ракетний Бракмаш», «Pieceberries» і «Бункерний Дід» з Палацом-босом) та живий чат ExilNova+. Незабаром на Android!'
+                  : 'We are building Attack Them! — a 16-bit pseudo-3D night tactical drone & cruise-missile strategy game: curved runway trajectories, radar-baiting decoys, FPV swarms, Neptune-M & Storm-Shadow strikes, 6 campaigns (52 operations—Southern Refineries free plus 5 expansion packs ending at Bunker Grandpa’s hilltop Palace Boss), and reactive ExilNova+ morning battle reports. Coming soon to Android!'}
+              </p>
+              <p style="margin-top: 0.5rem;"><a href="https://attackthem.locadeserta.com/${isUk ? 'uk/' : ''}" class="btn btn-sm btn-primary">${isUk ? '🎯 Сайт гри' : '🎯 Game site'}</a></p>
+            </div>
+          </div>
+          <div class="news-item">
             <img class="news-thumb" src="/assets/news/valka-launch.webp" alt="" width="176" height="99" loading="lazy" decoding="async">
             <div class="news-date">${isUk ? '22 Листопада 2026' : 'Nov 22, 2026'}</div>
             <div>
